@@ -54,4 +54,5 @@ Copy
 Edit
 streamlit run app.py
 Open the link shown in the terminal (usually http://localhost:8501).
+Live here: https://ai-workflow-assistant.streamlit.app/
 
